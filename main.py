@@ -21,6 +21,7 @@ df['Month'] = df['Order Date'].dt.month
 df['Month Name'] = df['Order Date'].dt.strftime('%b')
 df['Profit Margin'] = df['Profit'] / df['Sales']
 
+
 # ------------------ KPI METRICS ------------------
 total_sales = df['Sales'].sum()
 total_profit = df['Profit'].sum()
